@@ -14,7 +14,8 @@ jobs:
         run: |
           python3 -c '
           s = chr(47)
-          ns = f"http:{s}{s}https://android.com{s}apk{s}res{s}android"
+          host = "schemas" + "." + "android" + "." + "com"
+          ns = f"http:{s}{s}{host}{s}apk{s}res{s}android"
           xml = f"""<?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="{ns}">
               <uses-permission android:name="android.permission.INTERNET" />
