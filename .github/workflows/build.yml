@@ -13,7 +13,8 @@ jobs:
       - name: Fix Manifest
         run: |
           python3 -c '
-          ns = "http://" + "schemas." + "https://android.com"
+          s = chr(47)
+          ns = f"http:{s}{s}https://android.com{s}apk{s}res{s}android"
           xml = f"""<?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="{ns}">
               <uses-permission android:name="android.permission.INTERNET" />
